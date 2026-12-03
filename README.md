@@ -27,6 +27,9 @@ If Open Plantbook is useful to you, you can support its continued development:
 
 ## Open Plantbook Cloud release notes:
 
+## announcement 202612-03 (3 December 2026)
+**New integration: [Open Plantbook Agent Skills](https://github.com/slaxor505/openplantbook-agent-skills)** — lets AI assistants such as Claude Code, OpenAI Codex and OpenClaw search plants, read care information and manage user plants through the Open Plantbook API. See the repository for details.
+
 ## release 202610-30 (30 October 2026)
 **Milestone: A growing, evolving public plant database**
 
@@ -300,6 +303,7 @@ This library adds support of OpenPlantbook API for DotNet apps.
 - Added Python client by @Olen (https://github.com/Olen). Thanks and Kudos! The client is a step for Home-assistant.io integration and this is why it is a bit overcomplicated.  
 
 ## Integrations
+- [Open Plantbook Agent Skills](https://github.com/slaxor505/openplantbook-agent-skills) — AI agent skill for Claude Code, OpenAI Codex, OpenClaw and other [Agent Skills](https://agentskills.io/) tools. Search plants, read care data and manage user plants through the API.
 - [home-assistant](https://www.home-assistant.io/) integration. [Plant Monitor component](https://github.com/Olen/homeassistant-plant) and [PlantCard](https://github.com/Olen/lovelace-flower-card) which leverage the component. Discussion of HASS forum [here](https://community.home-assistant.io/t/cloud-plant-db-with-api-for-plantcard/).
 
 ## Usage
