@@ -27,6 +27,11 @@ If Open Plantbook is useful to you, you can support its continued development:
 
 ## Open Plantbook Cloud release notes:
 
+## release 202612-11 (11 December 2026)
+**Maintenance release: Security updates**
+
+- Updated the web framework and supporting libraries with security fixes.
+
 ## announcement 202612-03 (3 December 2026)
 **New integration: [Open Plantbook Agent Skills](https://github.com/slaxor505/openplantbook-agent-skills)** — lets AI assistants such as Claude Code, OpenAI Codex and OpenClaw search plants, read care information and manage user plants through the Open Plantbook API. See the repository for details.
 
